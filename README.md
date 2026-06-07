@@ -48,6 +48,7 @@ Answer Engine Optimization (AEO) is the process of optimizing your website to be
 ### Citation Tracking
 
 - [Peec AI](https://peec.ai) — Monitor how AI engines mention your brand.
+- [Parse](https://parse.gl) Tracks how your brand appears in ChatGPT and Google AI Overviews, benchmarks you against competitors, and tells you what to fix. Free lookup across 577,000+ brands, no signup.
 - [Scrunch AI](https://scrunch.ai) — AI search visibility analytics.
 - [Ahrefs Brand Radar](https://ahrefs.com) — Brand mention monitoring with AI search integration.
 - [AIClicks](https://aiclicks.io) — AEO tracking and optimization platform.
