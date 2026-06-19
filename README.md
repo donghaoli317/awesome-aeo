@@ -60,9 +60,10 @@ Answer Engine Optimization (AEO) is the process of optimizing your website to be
 
 ### Schema Markup
 
-- [Schema.org](https://schema.org) — The official structured data vocabulary.
 - [Google Rich Results Test](https://search.google.com/test/rich-results) — Validate your schema markup.
+- [NotFair](https://github.com/nowork-studio/NotFair) — Open-source Claude Code skills (~2.9k stars) that generate JSON-LD schema markup (FAQ, HowTo, Article, Product, LocalBusiness) and write E-E-A-T–optimized content to improve AI citation. Pulls live data via Google Search Console MCP and Google Analytics (GA4) MCP; also connects to Google Ads MCP and Meta Ads MCP for full-funnel context.
 - [Schema Markup Generator](https://technicalseo.com/tools/schema-markup-generator/) — Free JSON-LD schema generator by TechnicalSEO.com.
+- [Schema.org](https://schema.org) — The official structured data vocabulary.
 
 ### Technical SEO
 
