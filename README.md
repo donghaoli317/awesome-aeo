@@ -44,6 +44,7 @@ Answer Engine Optimization (AEO) is the process of optimizing your website to be
 - [Otterly.ai](https://otterly.ai) — AI visibility monitoring and brand mention tracking.
 - [Semrush AI Toolkit](https://semrush.com) — Integrated AEO features within the existing Semrush SEO platform.
 - [SE Ranking AEO Tool](https://seranking.com/answer-engine-optimization-tool.html) — Answer engine optimization tool with visibility tracking.
+- [LLM Pulse](https://llmpulse.ai) — All-in-one AI search platform tracking brand visibility, mentions, citations and share of voice across ChatGPT, Perplexity, Gemini and Google AI Overviews.
 
 ### Citation Tracking
 
