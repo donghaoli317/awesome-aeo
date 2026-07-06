@@ -40,6 +40,7 @@ Answer Engine Optimization (AEO) is the process of optimizing your website to be
 ### All-in-One AEO Platforms
 
 - [Aiden](https://goaiden.ai) — AI-powered SEO & AEO manager with 11 autonomous agents. Tracks citations across 5+ AI engines, generates deployment-ready fixes including schema markup, optimized content, and technical improvements.
+- [AnswerLens](https://app.sfdj.net/) — Public-evidence audit for B2B SaaS AEO readiness; checks crawlable pages, `llms.txt`, pricing, comparison, docs, proof, and trust pages before a paid fix-plan report.
 - [Profound](https://profound.com) — Enterprise AEO analytics platform with brand mention tracking across AI engines.
 - [Otterly.ai](https://otterly.ai) — AI visibility monitoring and brand mention tracking.
 - [Semrush AI Toolkit](https://semrush.com) — Integrated AEO features within the existing Semrush SEO platform.
