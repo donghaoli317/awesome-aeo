@@ -129,6 +129,7 @@ Understanding each AI search engine's crawler and access requirements:
 - [r/artificial](https://reddit.com/r/artificial) — Discussions about AI technology including AI search.
 - [Search Engine Journal](https://www.searchenginejournal.com/) — Industry publication covering SEO and AEO trends.
 - [Search Engine Land](https://searchengineland.com/) — News and analysis about search engine marketing.
+- [The GEO Community](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ## Contributing
 
