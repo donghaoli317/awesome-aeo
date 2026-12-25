@@ -51,6 +51,7 @@ Answer Engine Optimization (AEO) is the process of optimizing your website to be
 - [Scrunch AI](https://scrunch.ai) — AI search visibility analytics.
 - [Ahrefs Brand Radar](https://ahrefs.com) — Brand mention monitoring with AI search integration.
 - [AIClicks](https://aiclicks.io) — AEO tracking and optimization platform.
+- [Am I the Answer](https://amitheanswer.com) — AI visibility audit that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business, and which competitors they recommend instead.
 
 ### Content Optimization
 
